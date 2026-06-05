@@ -41,7 +41,7 @@ Console.WriteLine($"Hình chữ nhật có chiều dài {rectangleLongLength} v�
 
 Console.WriteLine("Bài 7: Hình tròn và hằng số Const:");
 const double PI = 3.14159;
-const double radius = 5.5;
+double radius = 5.5;
 double chuViHinhTron = 2 * PI * radius;
 double dienTichHinhTron = PI * radius * radius;
 Console.WriteLine($"Hình tròn có bán kính {radius}. Chu vi hình tròn: {chuViHinhTron}, diện tích hình tròn: {dienTichHinhTron}.\n");
